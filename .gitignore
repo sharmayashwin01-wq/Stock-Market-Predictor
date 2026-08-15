@@ -1,0 +1,30 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Generated run outputs (regenerated each run — not tracked)
+outputs/*.png
+outputs/*.csv
+!outputs/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Packaging
+*.egg-info/
+dist/
+build/
